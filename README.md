@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Suresh 👋
 
-<!--
-**Suresh-S-007/Suresh-S-007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Java Full Stack Developer | CSE Graduate
 
-Here are some ideas to get you started:
+I'm a Computer Science graduate passionate about software development and building web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 B.E. Computer Science and Engineering – 2026
+
+📚 Currently learning Java Full Stack Development at QSpiders, Chennai.
+
+### 💻 Technical Skills
+
+- **Programming:** Java, JavaScript
+- **Frontend:** HTML, CSS, React, Bootstrap
+- **Database:** SQL
+- **Tools:** Git, GitHub
+
+### 🚀 My Projects
+
+**FoodieHub – Restaurant Website**
+
+A frontend restaurant website built with web technologies.
+
+🔗 https://foodiehub-restaurant.vercel.app
+
+### 📫 Connect With Me
+
+- LinkedIn: https://linkedin.com/in/suresh-s-13s2004
+- GitHub: https://github.com/Suresh-S-007
