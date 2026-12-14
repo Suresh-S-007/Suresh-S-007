@@ -2,11 +2,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,50:292318,100:101010&height=180&section=header&text=SURESH%20%2F%20007&fontSize=55&fontColor=E6CA8B&fontAlignY=45&desc=JAVA%20FULL%20STACK%20DEVELOPER%20%7C%20REACT%20%7C%20UI%2FUX&descSize=13&descAlignY=72&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,50:292318,100:101010&height=180&section=header&text=SURESH%20%2F%20S&fontSize=55&fontColor=E6CA8B&fontAlignY=45&desc=JAVA%20FULL%20STACK%20DEVELOPER%20%7C%20REACT%20%7C%20UI%2FUX&descSize=13&descAlignY=72&animation=fadeIn" width="100%" />
 
 <br/>
 
-# HELLO, I'M SURESH. 👋
+# I'M SURESH.
 
 ### Java Full Stack Developer · React Developer · UI/UX Enthusiast
 
